@@ -214,6 +214,6 @@ ORDER BY month;
 
 ## Author
 
-**[Your Name]**
-B.Tech Computer Science and Engineering
-[Your College Name]
+**Eshan Dharmendra Deo**
+B.Tech Computer Science and Engineering (AI-ML)
+[JSPM UNIVERSITY PUNE]
